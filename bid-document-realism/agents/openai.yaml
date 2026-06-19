@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bid Document Realism"
+  short_description: "Draft realistic Chinese bid documents"
+  default_prompt: "Use this skill to create or repair a Chinese tender/bid DOCX with realistic structure, attachments, and self-audit."
