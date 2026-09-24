@@ -51,6 +51,14 @@ Inventory attachment images and archives before inserting them:
 python3 bid-document-realism/scripts/inventory_bid_attachments.py path/to/assets_or_archive --json
 ```
 
+## Hardening Docs
+
+Additional guidance documents for quality control and risk mitigation:
+
+- [企业数字化／网络安全标书"水分"自查清单](bid-document-realism/hardening/01-enterprise-digital-security-bid-water-checklist.md) — 识别五类虚浮内容，提供可验证证据改写方法和 10 个自查问题。
+- [边界显示：公开能力展示的绿灯/红灯/灰区](bid-document-realism/hardening/02-bianyi-xianshi-public-capability-boundary.md) — 定义可公开内容的边界，区分开源贡献与商业案例，不虚构客户。
+- [月度服务合同 SOW 骨架](bid-document-realism/hardening/03-monthly-retainer-sow-skeleton.md) — 一页式 SOW 模板，包含范围、验收、排除事项、变更控制。
+
 ## Safety Boundary
 
 This skill is suitable for coursework, internal drafting, and proposal-document quality review. For real procurement submission, replace all simulated materials with valid company credentials, signed authorizations, seals, and verified certificates.
