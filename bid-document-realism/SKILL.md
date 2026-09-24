@@ -126,6 +126,14 @@ GO for coursework or simulated delivery means:
 
 Real procurement remains CONDITIONAL until real valid credentials, authorizations, seals, signatures, and official submission formatting are supplied and verified.
 
+## Hardening References
+
+For additional quality control guidance, see `hardening/`:
+
+- `01-enterprise-digital-security-bid-water-checklist.md` — 五类水分识别 + 可验证证据改写 + 10 问自查
+- `02-bianyi-xianshi-public-capability-boundary.md` — 绿灯/红灯/灰区边界；开源≠商业案例；不虚构客户
+- `03-monthly-retainer-sow-skeleton.md` — 一页式 SOW：范围、验收、排除、变更控制
+
 ## Scripts
 
 Use the bundled realism audit:
